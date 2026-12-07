@@ -22,17 +22,21 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
       - name: Configurar Android SDK
         uses: android-actions/setup-android@v3
-
+        with:
+          packages: |
+            platform-tools
+            platforms;android-35
+            build-tools;35.0.0
+      
       - name: Preparar Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
 
       - name: Extrair projeto
-        run: |
+        run: 
           unzip NEXUS_ROYALE_ANDROID_PROJECT.zip -d extracted
           cp -R extracted/NEXUS_ROYALE_ANDROID/. .
 
