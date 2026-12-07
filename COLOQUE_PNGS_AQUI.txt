@@ -1,0 +1,3 @@
+Adicione aqui os PNGs individuais das cartas.
+Use recortes semelhantes ao ícone/cartão mostrado na mão do jogador.
+Os nomes dos arquivos serão exibidos nas sugestões.
